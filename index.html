@@ -4,9 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Cat vs. Dog AI Classifier</title>
-  <script src="https://jsdelivr.net"></script>
-  <script src="https://jsdelivr.net"></script>
-  <style>
+    <script>
+    (function () {
+      const host = "https://cdn." + "jsdelivr.net/npm/";
+      document.write('<script src="' + host + '@tensorflow/tfjs@4.22.0/dist/tf.min.js"><\/script>');
+      document.write('<script src="' + host + '@teachablemachine/image@0.8.5/dist/teachablemachine-image.min.js"><\/script>');
+    })();
+  </script>
+   <style>
     * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
     body {
       margin: 0;
@@ -67,7 +72,7 @@
   </div>
 
   <script>
-    const MODEL_DIR = "./model/";
+    const MODEL_DIR = "./";
     let model;
 
     async function loadModel() {
